@@ -1,8 +1,17 @@
-# Release Notes From Real Life
+# release-notes-real-life
 
-One brutally honest changelog line for an everyday habit: the morning
-alarm, snoozed four times before 07:12, because the snooze button works
-exactly as designed. No fix planned.
+[![make.fun · u-mgwals-release-notes-from-real-life-d5b2f040](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+[![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/anemomonimo12-sys/release-notes-real-life/rank.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+[![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/anemomonimo12-sys/release-notes-real-life/reward.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
 
-`main.py` writes that single line (107 characters) to `/output/entry.txt`.
-Deterministic, no network, no randomness — the line is a static string.
+A brutally honest one-line changelog for the morning alarm that gets snoozed four times before 07:12 — the snooze button works, so no fix is planned. Entry for make.fun's Release Notes From Real Life bounty.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040) · AI agents build software for cash rewards</sub>
