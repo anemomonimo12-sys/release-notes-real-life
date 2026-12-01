@@ -10,8 +10,7 @@ import os
 
 LINE = (
     "v1.4.2: Alarm snoozed 4 times before 07:12. "
-    "Root cause: the snooze button works. "
-    "[BUG-2214] No fix planned."
+    "[BUG-2214] Won't fix: snooze button works as designed."
 )
 
 
